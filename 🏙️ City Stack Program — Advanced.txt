@@ -1,0 +1,95 @@
+# 🏙️ City Stack Program — Advanced Version
+
+This project is an **enhanced version** of the basic City Stack program.  
+It extends the previous stack implementation by adding **alphabetical ordering** of cities and a built‑in sort display feature.  
+This program demonstrates knowledge of **stacks**, **linked structures**, **string comparison**, and **data organization** in Java.
+
+---
+
+## ✨ New Features (Compared to Version 1)
+✅ Automatically inserts each city in **alphabetical order** using a temporary stack  
+✅ Displays all cities in a **sorted list (A–Z)**  
+✅ Uses a **private inner class** for the stack’s nodes  
+✅ Adds case‑insensitive string comparison for consistent sorting  
+✅ Better structure, encapsulation, and code readability  
+
+---
+
+## 🧱 Project Structure
+
+CityStackProject_Advanced/
+├── src/
+│ ├── CityStack.java
+│ ├── CityStackDemo.java
+│ └── Node.java
+└── README.md
+- **CityStack.java** → Implements the alphabetical stack and includes an inner `Node` class.  
+- **CityStackDemo.java** → Console‑based driver program for menu input and output.  
+- **Node.java** → (Unused in this version but retained for comparison with the first assignment.)
+
+---
+
+## 🧩 Class Overview
+
+### `CityStack`
+Handles all stack operations:
+- `pushCity(String cityName)` — inserts a city alphabetically  
+- `popCity()` — removes and returns the top (most recently added or highest alphabetical) city  
+- `isEmpty()` — checks if stack has no cities  
+- `sortInAlphabeticalOrder()` — displays current cities alphabetically (case‑insensitive)
+
+### `CityStackDemo`
+Interactive console menu:
+1️⃣ Add a city  
+2️⃣ Remove the most recent city  
+3️⃣ List all cities in alphabetical order  
+
+---
+
+## 💻 Example Run
+
+Choose an option:
+
+Add a city.
+Remove the last city.
+List all cities in alphabetical order.
+Enter a city name: Tokyo
+Enter a city name: Amsterdam
+Enter a city name: Berlin
+
+Cities stored in alphabetical order:
+
+Amsterdam
+Berlin
+Tokyo
+Removed city: Tokyo
+
+---
+
+## ▶️ How to Compile and Run
+
+### **Compile**
+Make sure you have Java installed:
+```bash
+java -version
+
+
+🛠️ Technologies Used
+Language: Java
+Concepts: Stacks, Linked Lists, Alphabetical Insertion, Case‑Insensitive Sorting, Exception Handling
+Tools: IntelliJ IDEA / VS Code / Terminal
+🧠 What I Learned
+How to use linked structures to manage a dynamic stack of data
+How to preserve ordering inside a stack using a temporary structure
+Implementing string comparison logic (compareTo & custom sorting)
+Using inner classes to improve encapsulation and code organization
+Practicing exception handling with input validation and empty stack errors
+📈 Future Improvements
+🔹 Add file I/O to save and restore the stack from a text file
+🔹 Create a graphical (Swing or JavaFX) interface
+🔹 Implement custom error messages for invalid characters or empty input
+
+🧑‍💻 Author 
+John Delfin
+🎓 Sophomore Computer Science Student – Data Structures Course
+🗓️ Year: 2025
